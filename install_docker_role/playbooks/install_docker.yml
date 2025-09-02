@@ -1,0 +1,9 @@
+---
+
+- name: Install Docker engine on Debian
+  hosts: myhosts
+  become: true
+  gather_facts: true
+  roles:
+    - install_docker.yml
+    
